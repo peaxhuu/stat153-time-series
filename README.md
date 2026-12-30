@@ -6,11 +6,11 @@ My homework from Stat 153 at UC Berkeley, Fall 2026, taught by Aditya Guntuboyin
 
 | Homework | Methods | Data |
 |---|---|---|
-| [HW 1](homework/hw01.qmd) (R) | Bayesian linear regression, trend and Fourier seasonal models, 36-month forecast, polynomial degree selection | CPI, alcohol retail sales, Google Trends ("yahoo") |
-| [HW 2](homework/hw02.ipynb) | Sinusoidal models, periodogram and DFT, change-point and piecewise-linear trend models, posterior sampling | Piano audio, Google Trends ("mask", "halloween", "golf"), US construction spending |
-| [HW 3](homework/hw03.ipynb) | Ridge and LASSO trend estimation, cross-validation, Bayesian regularization, audio denoising | Federal minimum wage, Minnesota temperatures, piano audio, Google Trends ("golf") |
-| [HW 4](homework/hw04.ipynb) | Spectral density estimation, AR models, order selection, log and differencing transformations, multi-step forecasts | EEG recordings, US population, alcohol retail sales, consumer spending on services |
-| [HW 5](homework/hw05.ipynb) | ARMA and seasonal ARIMA, AIC/BIC selection, residual diagnostics, VAR, Granger causality, Kalman filter for MA(1) | Sunspots, 10-year Treasury yields, Google Trends ("golf", "aquarium"), S&P 500 and Nikkei 225 returns |
+| [HW 1](homework_one_stat153.qmd) (R) | Bayesian linear regression, trend and Fourier seasonal models, 36-month forecast, polynomial degree selection | CPI, alcohol retail sales, Google Trends ("yahoo") |
+| [HW 2](HW2_stat153.ipynb) | Sinusoidal models, periodogram and DFT, change-point and piecewise-linear trend models, posterior sampling | Piano audio, Google Trends ("mask", "halloween", "golf"), US construction spending |
+| [HW 3](HW3_STAT153.ipynb) | Ridge and LASSO trend estimation, cross-validation, Bayesian regularization, audio denoising | Federal minimum wage, Minnesota temperatures, piano audio, Google Trends ("golf") |
+| [HW 4](HW4_Stat153.ipynb) | Spectral density estimation, AR models, order selection, log and differencing transformations, multi-step forecasts | EEG recordings, US population, alcohol retail sales, consumer spending on services |
+| [HW 5](HW5_STAT153.ipynb) | ARMA and seasonal ARIMA, AIC/BIC selection, residual diagnostics, VAR, Granger causality, Kalman filter for MA(1) | Sunspots, 10-year Treasury yields, Google Trends ("golf", "aquarium"), S&P 500 and Nikkei 225 returns |
 
 ## Selected results
 
